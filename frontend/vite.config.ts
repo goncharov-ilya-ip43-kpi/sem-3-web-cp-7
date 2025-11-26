@@ -2,7 +2,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig({
     root: 'src/',
-    base: '/sem-3-web-cp-7-front/',
+    base: '/cp7/',
     build: {
         outDir: '../dist/',
         emptyOutDir: true
